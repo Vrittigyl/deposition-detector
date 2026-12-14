@@ -11,7 +11,7 @@ The system separates **LLM-based extraction from deterministic legal evaluation*
 | Classification | Detection Logic | Legal Basis |
 |---|---|---|
 | **DIRECT** | Opposing stances or polarity flips on the same factual proposition. | [FRE 613(b)](https://www.law.cornell.edu/rules/fre/rule_613): Prior inconsistent statements |
-| **INFERENTIAL** | Material time shifts or a retreat from certainty to hedging. | [Wigmore on Evidence, § 1040](https://books.google.com/books?q=Wigmore+Evidence+Trials+Common+Law+Section+1040) |
+| **INFERENTIAL** | Material time shifts or a retreat from certainty to hedging. | [Wigmore on Evidence, § 1040](https://repository.law.umich.edu/cgi/viewcontent.cgi?article=10096&context=mlr) |
 | **FALSE_POSITIVE** | Compatible additions, consistent statements, or minor time differences within tolerance. | [FRE 403](https://www.law.cornell.edu/rules/fre/rule_403): Exclusion of evidence |
 
 This helps filter minor or memory-tolerant variations before assigning scores.
